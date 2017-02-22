@@ -27,6 +27,6 @@ Ejecutamos el proyecto en el emulador y se nos muestra lo siguiente.
 
 Sustituimos la imagen por una nuestra y lo ejecutamos como aplicación de escritorio.
 
-![Imagen5](https://github.com/fuermiguel/Lab6Ejercicio1/blob/master/Imagenes/02.PNG "libGDX")
+![Imagen5](https://github.com/fuermiguel/Lab6Ejercicio1/blob/master/Imagenes/05.PNG "libGDX")
 
 
