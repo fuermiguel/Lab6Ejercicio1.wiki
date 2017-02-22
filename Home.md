@@ -16,4 +16,9 @@ Una vez cumplimentados todos los atributos haremos clic en **Generate** y comenz
 Pantallazo de la ventana:
 ![Imagen1](https://github.com/fuermiguel/Lab6Ejercicio1/blob/master/Imagenes/02.PNG "libGDX")
 
+Abrir el Android Studio, hacer clic en File / Open y seleccione el proyecto en la ruta indicada en el asistente. Una vez abierto, haciendo clic en la pestaña Project de la izquierda, podrá observar tres subproyectos:  
+**android**, **core** y **desktop**; android y desktop nos servirán para configurar y personalizar la aplicación para cada una de las dos plataformas y en core definiremos los ficheros comunes, toda la implementación del juego. 
+
+![Imagen1](https://github.com/fuermiguel/Lab6Ejercicio1/blob/master/Imagenes/03.PNG "libGDX")
+
 
