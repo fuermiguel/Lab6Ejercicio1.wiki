@@ -11,4 +11,9 @@ Para ejecutarlo tendremos que abrir un terminal y ejecutar el comando > java -ja
 Se muestra una pantalla como esta:
 ![Imagen1](https://github.com/fuermiguel/Lab6Ejercicio1/blob/master/Imagenes/01.PNG "libGDX")
 
+Una vez cumplimentados todos los atributos haremos clic en **Generate** y comenzará la descarga y configuración de los ficheros necesarios, si nos pregunta si queremos continuar con versiones más recientes de las android build tools o de las Android API, responde que sí.
+
+Pantallazo de la ventana:
+![Imagen1](https://github.com/fuermiguel/Lab6Ejercicio1/blob/master/Imagenes/02.PNG "libGDX")
+
 
