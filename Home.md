@@ -9,6 +9,6 @@ El fichero descargado será el GDX-setup.jar.
 Para ejecutarlo tendremos que abrir un terminal y ejecutar el comando > java -jar /ruta/al/fichero/gdx-setup.jar
 
 Se muestra una pantalla como esta:
-<https://github.com/fuermiguel/Lab6Ejercicio1/blob/master/Imagenes/01.PNG>
+![Imagen1](https://github.com/fuermiguel/Lab6Ejercicio1/blob/master/Imagenes/01.PNG "libGDX")
 
 
